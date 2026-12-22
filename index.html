@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="SL47EY-WRKnHeRNxJeG19D81QKvcQV2u8zUzlTPKFc8">
+  <meta name="yandex-verification" content="7629c1589516167c">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xlopiniumgreat — Developer of ARK SplitScreen Enhanced</title>
+  <meta name="description" content="Developer home of xlopiniumgreat. Explore ARK SplitScreen Enhanced, a local co-op mod for Steam PreAquatica 358.26, with source code and player guides.">
+  <link rel="canonical" href="https://xlopiniumgreat.github.io/">
+  <link rel="icon" type="image/svg+xml" href="./ARK-SplitScreen-Enhanced/split.svg">
+  <meta name="theme-color" content="#0b141c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="xlopiniumgreat — ARK SplitScreen Enhanced">
+  <meta property="og:description" content="Local co-op for ARK Survival Evolved on one Windows PC. Explore the mod, source code and player guides.">
+  <meta property="og:url" content="https://xlopiniumgreat.github.io/">
+  <meta property="og:image" content="https://xlopiniumgreat.github.io/ARK-SplitScreen-Enhanced/the-island-split-screen.jpg">
+  <meta property="og:image:alt" content="Two players on The Island, each with a separate view and hotbar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      color-scheme: only dark;
+      --ink: #0b141c;
+      --text: #f2f8fb;
+      --muted: #b6cad6;
+      --mint: #5cead2;
+      --amber: #ffca77;
+      --line: #2b404e;
+      --mono: "Cascadia Mono", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      width: min(74rem, 90%);
+      margin: auto;
+      background: var(--ink);
+      color: var(--muted);
+      font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif;
+    }
+    h1, h2, p, figure, ul { margin: 0; }
+    h1, h2, strong { color: var(--text); }
+    a { color: var(--mint); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    a:hover { color: white; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
+    .skip { position: absolute; top: -8rem; padding: .6rem; background: var(--ink); }
+    .skip:focus { top: .8rem; }
+    header, h1, nav, .actions, figcaption, .guides li a, footer {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .6rem 1.5rem;
+    }
+    header, footer, figcaption, .guides li a { justify-content: space-between; }
+    header { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+    h1 { font-size: 1.32rem; letter-spacing: -.03em; gap: .7rem; }
+    nav { font-size: .96rem; }
+    nav a, .guides a { color: var(--text); text-decoration: none; }
+    nav a:hover, .guides a:hover, .arrow, .project h2 span { color: var(--mint); }
+    .project {
+      display: grid;
+      grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+      align-items: center;
+      gap: 5%;
+      padding: clamp(2.8rem, 6vw, 5.5rem) 0;
+    }
+    .status, figcaption { font: 600 .8rem/1.5 var(--mono); letter-spacing: .04em; }
+    .status { color: var(--amber); text-transform: uppercase; }
+    .project h2 {
+      font-size: clamp(2rem, 4.3vw, 3.75rem);
+      line-height: 1.04;
+      letter-spacing: -.05em;
+      margin: .35em 0;
+    }
+    .project h2 span { display: block; }
+    .intro { max-width: 46ch; font-size: 1.14rem; }
+    .requirements { margin-top: 1rem; font-size: .94rem; }
+    .actions { margin-top: 1.65rem; font-size: 1rem; font-weight: 650; }
+    .primary {
+      background: #0c584e;
+      border: 1px solid var(--mint);
+      color: white;
+      border-radius: .38rem;
+      padding: .72rem 1.1rem;
+      text-decoration: none;
+    }
+    .primary:hover { background: #146b5d; border-color: white; }
+    figure a, figure img { display: block; border-radius: .58rem; }
+    figure img { width: 100%; height: auto; border: 1px solid #385260; }
+    figure a:hover img { border-color: var(--mint); }
+    figcaption { margin-top: .75rem; font-weight: 400; gap: .3rem .8rem; }
+    figcaption span { color: var(--amber); }
+    .guides h2 { font-size: 1.6rem; letter-spacing: -.025em; margin-bottom: .65rem; }
+    .guides ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 5%; padding: 0; list-style: none; }
+    .guides li { border-top: 1px solid var(--line); }
+    .guides li a { padding: 1rem 0; flex-wrap: nowrap; gap: .5rem; font-weight: 600; }
+    .arrow { font-size: 1.25rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 2.6rem; padding: 1.6rem 0 2.6rem; font-size: .91rem; }
+    @media (max-width: 57rem) {
+      .project { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 2.5rem 0; }
+      .project h2 { font-size: clamp(2rem, 9.5vw, 3.6rem); }
+      .intro { max-width: 60ch; }
+    }
+    @media (max-width: 40rem) {
+      .guides ul { grid-template-columns: 1fr; }
+      .actions { gap: .8rem 1.15rem; }
+      header { padding: 1rem 0; }
+      footer { margin-top: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#project">Skip to project</a>
+  <header>
+    <h1><img src="./ARK-SplitScreen-Enhanced/split.svg" width="36" height="31" alt="">xlopiniumgreat</h1>
+    <nav aria-label="Profile and language">
+      <a href="https://github.com/xlopiniumgreat/ARK-SplitScreen-Enhanced/blob/main/README-RU.md" lang="ru" hreflang="ru">Русский</a>
+      <a href="https://github.com/xlopiniumgreat">GitHub profile <span class="arrow" aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="project" id="project" aria-labelledby="project-title">
+      <div>
+        <p class="status">Windows mod &nbsp; / &nbsp; 0.2.0 in development</p>
+        <h2 id="project-title">ARK SplitScreen <span>Enhanced</span></h2>
+        <p class="intro">I maintain this independent mod for playing ARK Survival Evolved together on one PC. Each player gets a separate view, hotbar and ARK Data storage.</p>
+        <p class="requirements"><strong>Steam PreAquatica 358.26 only.</strong> Use two XInput controllers in local single player without BattlEye.</p>
+        <div class="actions">
+          <a class="primary" href="./ARK-SplitScreen-Enhanced/">Explore the project &nbsp; <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/xlopiniumgreat/ARK-SplitScreen-Enhanced">View source</a>
+        </div>
+      </div>
+      <figure>
+        <a href="./ARK-SplitScreen-Enhanced/the-island-split-screen.jpg">
+          <img src="./ARK-SplitScreen-Enhanced/the-island-split-screen.jpg" width="1920" height="1057" fetchpriority="high"
+               alt="Open the full screenshot of two players at the green obelisk on The Island. Player two is on the left and the host on the right.">
+        </a>
+        <figcaption><span>The Island</span> Test build with automatic P2 joining</figcaption>
+      </figure>
+    </section>
+    <section class="guides" aria-labelledby="guide-title">
+      <h2 id="guide-title">Player guides</h2>
+      <ul>
+        <li><a href="./ARK-SplitScreen-Enhanced/split-screen-pc.html">Set up split screen on PC <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/two-controllers.html">Connect two controllers <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/vertical-split-screen.html">Set up vertical split screen <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/cave-black-screen.html">Fix a black screen in caves <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/inventory-input.html">Keep moving while your partner checks inventory <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/aquatica-support.html">Check Aquatica compatibility <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/character-transfer.html">Transfer survivors and dinosaurs <span class="arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="./ARK-SplitScreen-Enhanced/frame-generation.html">Check HSF frame generation <span class="arrow" aria-hidden="true">→</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Based on <a href="https://github.com/TheSplitScreenGuy/Ark-Survival-Evolved-Splitscreen/tree/68c410bda5fead19ba09d355e99e3a5843babf92">TheSplitScreenGuy’s original mod</a>, © 2026 JorgeMayo11789, <a href="https://github.com/xlopiniumgreat/ARK-SplitScreen-Enhanced/blob/main/core/LICENSE">MIT</a>.</p>
+    <a href="https://github.com/xlopiniumgreat/ARK-SplitScreen-Enhanced/blob/main/NOTICE.md">Credits and licenses</a>
+  </footer>
+</body>
+</html>

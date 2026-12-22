@@ -1,2 +1,5 @@
 # xlopiniumgreat.github.io
-Projects by xlopiniumgreat. ARK SplitScreen Enhanced for local co-op on PC, player guides and test results.
+
+[Developer homepage](https://xlopiniumgreat.github.io/) · [ARK SplitScreen Enhanced](https://github.com/xlopiniumgreat/ARK-SplitScreen-Enhanced) · [Player guides and test results](https://xlopiniumgreat.github.io/ARK-SplitScreen-Enhanced/)
+
+The root site links to the independently published ARK project. Each site has its own sitemap. The root `robots.txt` lists both.

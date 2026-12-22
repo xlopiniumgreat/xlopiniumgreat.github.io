@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xlopiniumgreat.github.io/sitemap.xml
+Sitemap: https://xlopiniumgreat.github.io/ARK-SplitScreen-Enhanced/sitemap.xml
